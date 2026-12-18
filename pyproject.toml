@@ -1,4 +1,5 @@
 [project]
+<<<<<<< HEAD
 name = "myagenticaiprojects"
 version = "0.1.0"
 description = "Add your description here"
@@ -25,3 +26,18 @@ myagenticaiprojects = "myagenticaiprojects:main"
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
+=======
+name = "agentic-ai-course-v2-live"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "ipykernel>=7.3.0",
+    "langchain>=1.4.2",
+    "langchain-groq>=1.1.3",
+    "langchain-openai>=1.6.4",
+    "rich>=15.0.0",
+]
+>>>>>>> e2c69093d37e355d96b6090bbb07ba4fce483f1e
